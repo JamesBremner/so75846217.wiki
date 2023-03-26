@@ -4,7 +4,7 @@
 
 ```
 S C
-E maxspeed > 50
+QE maxspeed > 50
 D population < 1000
 ```
 
@@ -12,6 +12,6 @@ D population < 1000
 
 ```
 S C
-N food = chinese
+QV food = chinese
 D B
 ```
